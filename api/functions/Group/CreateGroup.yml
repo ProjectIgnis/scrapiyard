@@ -1,0 +1,12 @@
+--- !function
+name: CreateGroup
+namespace: Group
+description: >-
+  The function creates an empty group.
+status:
+  index: stable
+returns:
+  - type: [ Group ]
+    description: >-
+      An empty group.
+    required: true
