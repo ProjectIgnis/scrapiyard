@@ -1,0 +1,10 @@
+--- !constant
+name: SET_PINA
+enum: Archetype
+value: 0x1ec
+description: >-
+  The ["Piña"](https://yugipedia.com/wiki/Pi%C3%B1a) archetype.
+summary: Piña
+status:
+  index: unstable
+  message: Constant's name may change to follow its official English name.
