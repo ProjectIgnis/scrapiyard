@@ -1,0 +1,8 @@
+--- !constant
+name: EFFECT_COST_REPLACE
+enum: EffectCode
+value: 84012625
+description: Allows the affected player to replace the cost of certain cards with alternative costs (ex. "Cosmic Flare" banishing itself in place of a "Stardust" monster Tributing itself)
+summary: Allows alternate costs for certain cards
+status:
+  index: stable

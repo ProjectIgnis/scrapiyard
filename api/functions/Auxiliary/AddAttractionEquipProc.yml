@@ -1,0 +1,16 @@
+--- !function
+name: AddAttractionEquipProc
+namespace: aux
+description: >-
+  Creates and registers the standard [Effect](/api/types/Effect) 
+  of ["Attraction"](https://yugipedia.com/wiki/Attraction) cards
+  that lets them equip themselves to your ["Amazement"](https://yugipedia.com/wiki/Amazement) monster
+  or to a monster your opponent controls
+summary: Adds the equip effect of "Attraction" Traps
+parameters:
+  - name: c
+    type: [ Card ]
+    description: The card to register the effect to.
+status:
+  index: stable
+tags: [ registers-effect, special-handling ]
